@@ -1,0 +1,10 @@
+{
+    "name": "Hyeseong1835.Childcomponentholder.Editor",
+    "references": [
+      "Hyeseong1835.Childcomponentholder"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
